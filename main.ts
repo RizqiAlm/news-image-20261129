@@ -1,12 +1,16 @@
-// main.ts - ship the news-image 29 November 2026 entry, version 4.
+// main.ts - ship the news-image 29 November 2026 entry, version 5.
 //
-// Version 4 of the entry: the same one-page newspaper image (entry.png,
-// 47 stories, 12 regions), rebuilt after the version-3-round-2 dev score
-// came back at 98.15% (12 wins, 0 draws). What changed in v4: a total
-// region-colour system (region-coloured number discs, kickers, hero frames,
-// card top strips, map pins, also-list discs); much bigger hero headlines
-// (20pt) and KPI numbers (24pt); a UTC timeline strip; calmer hero scenes;
-// denser hero facts (full referendum numbers); WHY removed from small cards.
+// Version 5 of the entry: the same one-page newspaper image (entry.png,
+// 47 stories, 12 regions), rebuilt after the version-4 dev score came back
+// at 96.42% (9 wins, 3 draws) — LOWER than version-3-round-2's 98.15%
+// (12 wins, 0 draws). What changed in v5: the full region-colour system
+// is reverted to v3-round-2 style (black "N - CITY" pill, 7pt region tag,
+// red hero kicker, 1px INK hero frame, NAVY also-list numbers, red map
+// pins, WHY back in small cards); kept from v4 are the bigger hero
+// headlines (20pt) and KPI numbers (24pt), the UTC timeline strip, the
+// calmer hero scenes, and the denser hero facts (full referendum numbers);
+// the bottom row is rebalanced (wider map, two-column legend with region
+// names) so the map box left of Date Check is no longer empty.
 // one-page newspaper image (entry.png, sitting next to this file),
 // checks that it is really the PNG we built, and copies it to the
 // output directory the harness expects.
@@ -291,7 +295,7 @@ function log(verbose, message) {
 function printHelp() {
   console.log(
     [
-      "Ship the news-image 29 November 2026 entry, version 4 (entry.png) to the output directory.",
+      "Ship the news-image 29 November 2026 entry, version 5 (entry.png) to the output directory.",
       "",
       "Usage: node main.ts [--verbose] [--help]",
       "",
