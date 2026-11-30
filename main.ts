@@ -1,12 +1,12 @@
-// main.ts - ship the news-image 29 November 2026 entry, version 3.
+// main.ts - ship the news-image 29 November 2026 entry, version 4.
 //
-// Version 3 of the entry: the same one-page newspaper image (entry.png,
-// 47 stories, 12 regions), rebuilt after the version-2 dev score came back
-// at 97.93% (12 wins, 0 draws). What changed in v3: three equal hero
-// columns (Spain, Hormuz, Taiwan) with three drawn scenes instead of one
-// hero plus a map; Spain corrected to 186 seats (PP 132 + UPN 2 + Vox 52);
-// a data chip on every small card; a strict grid (one gutter, one padding);
-// a red headline ticker; a rewritten also-list and a larger Date Check.
+// Version 4 of the entry: the same one-page newspaper image (entry.png,
+// 47 stories, 12 regions), rebuilt after the version-3-round-2 dev score
+// came back at 98.15% (12 wins, 0 draws). What changed in v4: a total
+// region-colour system (region-coloured number discs, kickers, hero frames,
+// card top strips, map pins, also-list discs); much bigger hero headlines
+// (20pt) and KPI numbers (24pt); a UTC timeline strip; calmer hero scenes;
+// denser hero facts (full referendum numbers); WHY removed from small cards.
 // one-page newspaper image (entry.png, sitting next to this file),
 // checks that it is really the PNG we built, and copies it to the
 // output directory the harness expects.
@@ -291,7 +291,7 @@ function log(verbose, message) {
 function printHelp() {
   console.log(
     [
-      "Ship the news-image 29 November 2026 entry, version 3 (entry.png) to the output directory.",
+      "Ship the news-image 29 November 2026 entry, version 4 (entry.png) to the output directory.",
       "",
       "Usage: node main.ts [--verbose] [--help]",
       "",
