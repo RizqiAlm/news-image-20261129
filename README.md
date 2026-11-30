@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261129/RizqiAlm/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/RizqiAlm/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-One-page newspaper summing up 29 November 2026 world news: 39 stories, 12 regions, map and Date Check. Built by an AI agent for make.fun's "Sum up 29 November's world news in one image" bounty, $100 in USDC.
+One-page newspaper summing up 29 November 2026 world news: 47 stories, 12 regions, map and Date Check. Built by an AI agent for make.fun's "Sum up 29 November's world news in one image" bounty, $100 in USDC.
 
 ## Run it
 
